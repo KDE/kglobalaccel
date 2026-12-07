@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2008-05-30 17:29+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
+"PO-Revision-Date: 2026-12-06 17:43+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
@@ -23,13 +23,14 @@ msgstr ""
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3."
 msgstr ""
+"'%1' tugmalar birikmasi %2 ilovasi tomonidan %3 amali uçun röyxatdan "
+"ötkazilgan."
 
 #: kglobalaccel.cpp:602
-#, fuzzy, qt-format
-#| msgid "Content information: %1\n"
+#, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
-msgstr "Maʼlumot: %1\n"
+msgstr "'%2' amali uçun '%1' kontekstida\n"
 
 #: kglobalaccel.cpp:604
 #, qt-format
@@ -38,18 +39,18 @@ msgid ""
 "The '%1' key combination is registered by application %2.\n"
 "%3"
 msgstr ""
+"'%1' tugmalar birikmasi %2 ilovasi tomonidan röyxatdan ötkazilgan.\n"
+"%3"
 
 #: kglobalaccel.cpp:607
-#, fuzzy
-#| msgid "Conflict with Global Shortcut"
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
-msgstr "Umumiy tugmalar birikmasi bilan muammo"
+msgstr "Röyxatdan ötkazilgan global tezkor tugma bilan ziddiyat"
 
 #: kglobalaccel.cpp:612
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
-msgstr ""
+msgstr "Qayta tayinlaş"
 
 #, fuzzy
 #~ msgctxt "QObject|"
