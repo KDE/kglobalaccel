@@ -345,6 +345,9 @@ void KGlobalAccelPrivate::updateGlobalShortcut(/*const would be better*/ QAction
     if (globalFlags & KGlobalAccel::GlobalShortcutLoading::NoAutoloading) {
         setterFlags |= NoAutoloading;
     }
+    if (action->property("momentary").toBool()) {
+        setterFlags |= Momentary;
+    }
 
     if (actionFlags & ActiveShortcut) {
         const QList<QKeySequence> activeShortcut = actionShortcuts.value(action);
@@ -354,6 +357,9 @@ void KGlobalAccelPrivate::updateGlobalShortcut(/*const would be better*/ QAction
         // setPresent tells kglobalaccel that the shortcut is active
         if (!isConfigurationAction) {
             activeSetterFlags |= SetPresent;
+        }
+        if (QVariant passThrough = action->property("passThroughKeyEvent"); passThrough.canConvert<bool>()) {
+            activeSetterFlags |= passThrough.toBool() ? SetPassThroughKeyEvent : NoPassThroughKeyEvent;
         }
 
         // Sets the shortcut, returns the active/real keys
