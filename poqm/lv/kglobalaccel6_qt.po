@@ -8,13 +8,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008, 2010.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2009.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2024-01-20 14:41+0200\n"
-"Last-Translator: Māris Nartišs <maris.kde@gmail.com>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: \n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -22,15 +23,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Launchpad-Export-Date: 2007-11-22 17:44+0000\n"
 "X-Generator: Lokalize 22.12.3\n"
+"X-Launchpad-Export-Date: 2007-11-22 17:44+0000\n"
 "X-Qt-Contexts: true\n"
 
 #: kglobalaccel.cpp:598
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3."
-msgstr "Taustiņu kombinācija „%1“ ir reģistrēta %2 programmai %3 darbībai."
+msgstr "Taustiņu kombinācija „%1“ ir reģistrēta %2 lietotnei %3 darbībai."
 
 #: kglobalaccel.cpp:602
 #, qt-format
@@ -45,7 +46,7 @@ msgid ""
 "The '%1' key combination is registered by application %2.\n"
 "%3"
 msgstr ""
-"Taustiņu kombinācija „%1“ ir reģistrēta %2 programmai.\n"
+"Taustiņu kombinācija „%1“ ir reģistrēta %2 lietotnei.\n"
 "%3"
 
 #: kglobalaccel.cpp:607
@@ -59,22 +60,16 @@ msgid "Reassign"
 msgstr "Piešķirt"
 
 #, fuzzy
-#~| msgid "Maintainer"
 #~ msgctxt "QObject|"
 #~ msgid "Maintainer"
 #~ msgstr "Uzturētājs"
 
 #, fuzzy
-#~| msgid "Conflict with Global Shortcut"
 #~ msgctxt "KGlobalAccel|"
 #~ msgid "Conflict with Global Shortcut"
 #~ msgstr "Konflikts ar globālo īsceļu"
 
 #, fuzzy
-#~| msgid ""
-#~| "The '%1' key combination has already been allocated to the global action "
-#~| "\"%2\" in %3.\n"
-#~| "Do you want to reassign it from that action to the current one?"
 #~ msgctxt "KGlobalAccel|"
 #~ msgid ""
 #~ "The '%1' key combination has already been allocated to the global action "
